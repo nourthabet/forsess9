@@ -1,0 +1,135 @@
+* {
+    box-sizing: border-box
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0
+}
+
+body {
+    color: #1f2a37;
+    background: #ffffff;
+    line-height: 1.6;
+
+}
+
+.header {
+    background: linear-gradient(180deg, #f0f7ff, #ffffff 65%);
+    padding: 28px 20px 10px;
+    text-align: center;
+}
+
+.header h1 {
+    margin: 0;
+    color: #0B66C3;
+    line-height: 1.6;
+}
+
+.header p {
+    position: absolute;
+    left: 150px;
+    color: black;
+    line-height: 1.6;
+}
+
+.header .lead {
+    margin: 8px auto 22px;
+    color: #64748b;
+    max-width: 900px;
+}
+
+.container {
+    width: min(1100px, 92vw);
+    margin: 0 auto 60px;
+}
+
+.pcard {
+    background: #fff;
+    border-radius: 18px;
+    padding: 22px 18px 28px;
+    margin-left: 10px;
+    margin-top: 50px;
+    box-shadow: 0 8px 30px rgba(15, 23, 42, .08);
+    margin-bottom: 28px;
+}
+
+.subcard {
+    margin: 14px 8px 0;
+    background: #fff;
+    border-radius: 18px;
+    padding: 18px 18px 6px;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, .05);
+}
+
+.sectitle {
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+}
+
+.sectitle h2 {
+    margin: 0;
+    color: #0B66C3;
+}
+
+.yellow-line {
+    width: 6px;
+    height: 34px;
+    background: #FFB84D;
+    border-radius: 3px;
+}
+
+.subheader h3 {
+    margin: 0 0 6px;
+    color: #0B66C3;
+}
+
+
+.kv ul {
+    margin: 6px 0 14px 20px;
+    padding-left: 30px;
+    margin-left: 10px;
+}
+.slist{
+margin-left: 50px;
+}
+
+.notes-link a {
+    color: #0B66C3;
+
+}
+
+.coming-list {
+    padding-left: 0;
+    margin: 4px 4px 10px
+}
+
+.coming-list li {
+    margin: 8px 0
+}
+
+.study-tip {
+    background: #e3f4f4;
+    padding: 14px 18px;
+    border-radius: 8px;
+    color: #0b3d3d;
+    margin: 0;
+    border-left: 6px solid #1aa58f;
+}
+
+.footer {
+    color: #64748b;
+}
+
+.fline {
+    border: 0;
+    border-top: 1px solid #e5e7eb;
+    margin: 10px 0 12px;
+}
+
+.footer p {
+    margin: 0 0 30px;
+    text-align: center;
+}
